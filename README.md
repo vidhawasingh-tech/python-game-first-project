@@ -1,23 +1,36 @@
-Python Car Dodging Game 🚗
+# Python Interactive Game
 
-A classic 2D arcade car dodging game built with **Python** and **Pygame**. Steer your car along the highway, dodge oncoming traffic, and beat your high score!
+A beginner-friendly command-line game built in Python to practice foundational programming concepts, control flow, and user input handling.
 
-## 🎮 Features
-* Smooth left and right lane steering
-* Increasing difficulty and oncoming traffic obstacles
-* Score counter and instant **Game Over / Restart** screen
+## Features
+- Interactive text-based gameplay in the terminal
+- Input validation and conditional logic (`if/elif/else`)
+- Structured game loop using `while` loops and functions
 
-## 🕹️ Controls
-* **Left / Right Arrow Keys** (or **A / D**): Move the car left and right
-* **R**: Restart the game after a crash
+## Technologies Used
+- **Language:** Python 3
+- **Version Control:** Git & GitHub
 
-## ⚙️ How to Run Locally
-1. Make sure **Python 3** is installed on your computer.
-2. Install Pygame (or Pygame Community Edition):
+## How to Run Locally
+
+1. **Clone the repository:**
    ```bash
-   pip install pygame-ce
+   git clone https://github.com
+   cd python-game-first-project
    ```
-3. Run the game script:
+
+2. **Run the Python script:**
    ```bash
-   python myfirstprojectcaregame.py
+   python main.py
    ```
+   *(Note: Replace `main.py` with the actual filename of your `.py` script if it has a different name.)*
+
+## What I Learned
+- Structuring clean, readable Python code using functions
+- Managing game state and user choices with loops and conditionals
+- Using Git and GitHub to track and publish software projects
+
+## Author
+**Vidhawa Singh**  
+BSc Computer Science Student, University of the People  
+[GitHub Profile](https://github.com)
